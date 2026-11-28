@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "bluescythexx",
+	"version": "${version}",
+	"name": "BlueScytheXX",
+	"description": "Spawner ESP with a GUI. Open it with Right Shift.",
+	"authors": [],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/bluescythexx/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.bluescythexx.BlueScytheXX"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
